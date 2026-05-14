@@ -1,4 +1,23 @@
-﻿# OldTweetDeck
+﻿# OldTweetDeck (Unofficial Translation Fork)
+
+> [!IMPORTANT]
+> **This is an unofficial fork of [dimdenGD/OldTweetDeck](https://github.com/dimdenGD/OldTweetDeck), maintained by [@kik0220](https://github.com/kik0220).**
+>
+> Its sole purpose is to provide a reference implementation of the **automatic tweet translation feature** requested in [dimdenGD/OldTweetDeck#225](https://github.com/dimdenGD/OldTweetDeck/issues/225), as a candidate to be contributed back upstream via Pull Request. All credit for OldTweetDeck itself belongs to [@dimdenGD](https://github.com/dimdenGD).
+>
+> **Diff from upstream (only two files):**
+> - `src/translator.js` — new file (~576 lines, runs in the `MAIN` world)
+> - `manifest.json` — one-line change: register `src/translator.js` in the existing `MAIN`-world `content_scripts` entry
+>
+> `files/bundle.js` and `src/interception.js` are untouched. License: MIT (inherited from upstream).
+>
+> **AI collaboration disclosure:** The translation feature was developed collaboratively with **Claude Opus 4.7** under a spec-driven workflow (requirements → design → tasks → implementation, each phase reviewed by the human maintainer). Design decisions, API surface, and code review were authored by the maintainer; the AI assisted with implementation and refinement.
+>
+> **No support is provided here.** Issues, Discussions, and Pull Requests are disabled on this fork. For OldTweetDeck bugs unrelated to the translation feature, please report them to [upstream](https://github.com/dimdenGD/OldTweetDeck/issues). For feedback specifically on the translation feature, please comment on upstream [#225](https://github.com/dimdenGD/OldTweetDeck/issues/225).
+>
+> **Kill switch for the auto-translation:** set `localStorage.OTDautoTranslate = "0"` and reload.
+
+---
 
 Returns old TweetDeck!  
 
